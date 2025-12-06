@@ -1,0 +1,62 @@
+{
+    "enabled": true,
+    "options": {
+        "support": {
+            "label": "Support",
+            "description": "Need support off one of our support agents?",
+            "emoji": null,
+            "type": "submenu",
+            "callback": "support",
+            "category_id": 1446932181925630115
+        },
+        "hr_team": {
+            "label": "HR Team",
+            "description": "Need to speak to a member of our HR Team?",
+            "emoji": null,
+            "type": "submenu",
+            "callback": "hr_support",
+            "category_id": 1446932465934667777
+        },
+        "year_team_support": {
+            "label": "Year Team Support",
+            "description": "Need assistants from a member of our year teams then please use this option.",
+            "emoji": null,
+            "type": "submenu",
+            "callback": "year_support",
+            "category_id": 1446932609371210010
+        },
+        "reports": {
+            "label": "Reports",
+            "description": "Need to report a member?",
+            "emoji": null,
+            "type": "submenu",
+            "callback": "reports",
+            "category_id": 1446935972976529579
+        },
+        "leadership_reports": {
+            "label": "Leadership Reports",
+            "description": "Need to report a member that is higher then Department Director please use this option.",
+            "emoji": null,
+            "type": "submenu",
+            "callback": "slt",
+            "category_id": 1441886227598151862
+        }
+    },
+    "submenus": {
+        "support": {},
+        "hr_support": {},
+        "year_support": {},
+        "reports": {},
+        "slt": {}
+    },
+    "timeout": 30,
+    "close_on_timeout": false,
+    "anonymous_menu": false,
+    "embed_text": "Please select an option.",
+    "dropdown_placeholder": "Select an option to contact the staff team.",
+    "embed_title": null,
+    "embed_footer": null,
+    "embed_thumbnail_url": null,
+    "embed_footer_icon_url": null,
+    "embed_color": 3066993
+}

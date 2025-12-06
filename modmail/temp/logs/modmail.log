@@ -1,0 +1,368 @@
+2025-12-06 17:57:50 core.models[336] - INFO: Discord logging level: INFO.
+2025-12-06 17:57:50 __main__[181] - INFO: -------------------------
+2025-12-06 17:57:50 __main__[182] - INFO: ┌┬┐┌─┐┌┬┐┌┬┐┌─┐┬┬
+2025-12-06 17:57:50 __main__[183] - INFO: ││││ │ │││││├─┤││
+2025-12-06 17:57:50 __main__[184] - INFO: ┴ ┴└─┘─┴┘┴ ┴┴ ┴┴┴─┘
+2025-12-06 17:57:50 __main__[185] - INFO: v4.2.1
+2025-12-06 17:57:50 __main__[186] - INFO: Authors: kyb3r, fourjr, Taaku18
+2025-12-06 17:57:50 __main__[187] - INFO: -------------------------
+2025-12-06 17:57:50 __main__[188] - INFO: discord.py: v2.6.3
+2025-12-06 17:57:50 __main__[189] - INFO: -------------------------
+2025-12-06 17:57:50 __main__[234] - INFO: Starting bot without presence intent.
+2025-12-06 17:57:50 discord.client[666] - INFO: logging in using static token
+2025-12-06 17:57:51 discord.gateway[570] - INFO: Shard ID None has connected to Gateway (Session ID: ed218c296abba469817a3a4d9e1a12f9).
+2025-12-06 17:57:54 cogs.utility[648] - INFO: -------------------------
+2025-12-06 17:57:54 cogs.utility[657] - INFO: Activity set to: Custom Watching your support tickets. | DM for Support..
+2025-12-06 17:57:54 cogs.utility[664] - INFO: No status has been set.
+2025-12-06 17:57:54 __main__[546] - INFO: -------------------------
+2025-12-06 17:57:54 __main__[548] - INFO: Logged in as: Northwood Support Bot#6821
+2025-12-06 17:57:54 __main__[549] - INFO: Bot ID: 1442239512616112400
+2025-12-06 17:57:54 __main__[553] - INFO: Owners: mr_bus203
+2025-12-06 17:57:54 __main__[554] - INFO: Prefix: ?
+2025-12-06 17:57:54 __main__[555] - INFO: Guild Name: Northwood Secondary School
+2025-12-06 17:57:54 __main__[556] - INFO: Guild ID: 1441199822223966312
+2025-12-06 17:57:54 __main__[558] - INFO: Receiving guild ID: 1441200074620408021
+2025-12-06 17:57:54 __main__[559] - INFO: -------------------------
+2025-12-06 17:57:54 __main__[572] - INFO: There are 0 thread(s) pending to be closed.
+2025-12-06 17:57:54 __main__[573] - INFO: -------------------------
+2025-12-06 17:59:27 core.config[536] - INFO: Removing main_category_id.
+2025-12-06 17:59:27 cogs.modmail[159] - INFO: Granting mr_bus203 access to Modmail category.
+2025-12-06 17:59:29 core.config[359] - INFO: Setting main_category_id.
+2025-12-06 17:59:29 core.config[359] - INFO: Setting log_channel_id.
+2025-12-06 18:02:11 core.config[359] - INFO: Setting level_permissions.
+2025-12-06 18:02:11 __main__[1441] - INFO: Updating permissions for SUPPORTER, 1446924432093216798 (add=True).
+2025-12-06 18:02:11 cogs.utility[1443] - INFO: Granting Support Team access to Modmail category.
+2025-12-06 18:02:48 core.config[359] - INFO: Setting level_permissions.
+2025-12-06 18:02:48 __main__[1441] - INFO: Updating permissions for MODERATOR, 1446924482840101096 (add=True).
+2025-12-06 18:02:49 cogs.utility[1443] - INFO: Granting Support Admin access to Modmail category.
+2025-12-06 18:03:21 core.config[359] - INFO: Setting level_permissions.
+2025-12-06 18:03:21 __main__[1441] - INFO: Updating permissions for ADMINISTRATOR, 1446924531527585875 (add=True).
+2025-12-06 18:03:21 cogs.utility[1443] - INFO: Granting Support Ownership access to Modmail category.
+2025-12-06 18:04:30 __main__[1952] - WARNING: CommandNotFound: Command "a" is not found
+2025-12-06 18:05:28 core.config[359] - INFO: Setting dm_disabled.
+2025-12-06 18:06:08 __main__[1952] - WARNING: CommandNotFound: Command "dropdown" is not found
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_selection_log.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_precreate_channel.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_embed_image_url.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_embed_large_image.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_embed_color.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:06:46 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:06:55 __main__[1160] - INFO: A new thread was blocked from mr_bus203 due to disabled Modmail.
+2025-12-06 18:12:42 core.config[359] - INFO: Setting show_log_url_button.
+2025-12-06 18:13:25 core.config[359] - INFO: Setting mod_tag.
+2025-12-06 18:13:42 core.config[359] - INFO: Setting use_hoisted_top_role.
+2025-12-06 18:13:52 __main__[1952] - WARNING: CommandNotFound: Command "isenabled" is not found
+2025-12-06 18:14:17 core.config[359] - INFO: Setting dm_disabled.
+2025-12-06 18:14:55 core.config[359] - INFO: Setting use_hoisted_top_role.
+2025-12-06 18:16:29 core.config[359] - INFO: Setting mod_tag.
+2025-12-06 18:16:34 __main__[1978] - WARNING: CheckFailure: The check functions for command reply failed.
+2025-12-06 18:18:30 core.config[359] - INFO: Setting use_hoisted_top_role.
+2025-12-06 18:20:44 core.config[359] - INFO: Setting mod_typing.
+2025-12-06 18:21:18 core.config[359] - INFO: Setting thread_move_notify_mods.
+2025-12-06 18:21:58 core.config[359] - INFO: Setting thread_move_notify_mods.
+2025-12-06 18:23:29 core.config[359] - INFO: Setting use_hoisted_top_role.
+2025-12-06 18:23:55 core.config[359] - INFO: Setting mod_tag.
+2025-12-06 18:24:29 core.config[359] - INFO: Setting use_hoisted_top_role.
+2025-12-06 18:24:51 core.config[359] - INFO: Setting mod_tag.
+2025-12-06 18:25:47 core.config[359] - INFO: Setting confirm_thread_response.
+2025-12-06 18:27:31 core.config[359] - INFO: Setting disabled_new_thread_response.
+2025-12-06 18:27:42 core.config[359] - INFO: Setting dm_disabled.
+2025-12-06 18:27:54 cogs.utility[667] - INFO: Starting presence loop.
+2025-12-06 18:28:06 __main__[1160] - INFO: A new thread was blocked from mr_bus203 due to disabled Modmail.
+2025-12-06 18:30:01 core.config[359] - INFO: Setting thread_creation_response.
+2025-12-06 18:30:05 core.config[359] - INFO: Setting dm_disabled.
+2025-12-06 18:30:51 core.config[359] - INFO: Setting thread_creation_response.
+2025-12-06 18:31:20 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:31:20 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:31:20 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:31:20 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:31:20 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:31:20 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:31:20 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:31:20 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:31:20 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:31:20 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:31:20 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:31:20 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:34:06 core.config[359] - INFO: Setting level_permissions.
+2025-12-06 18:34:06 __main__[1441] - INFO: Updating permissions for SUPPORTER, 1446932264729706526 (add=True).
+2025-12-06 18:34:06 cogs.utility[1443] - INFO: Granting HR Support Team access to Modmail category.
+2025-12-06 18:34:17 core.config[359] - INFO: Setting level_permissions.
+2025-12-06 18:34:17 __main__[1441] - INFO: Updating permissions for SUPPORTER, 1446932329917583371 (add=True).
+2025-12-06 18:34:17 cogs.utility[1443] - INFO: Granting Leadership Support Team access to Modmail category.
+2025-12-06 18:37:59 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:37:59 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:37:59 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:37:59 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:37:59 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:37:59 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:37:59 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:37:59 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:37:59 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:37:59 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:37:59 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:37:59 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:38:08 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:38:08 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:38:08 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:38:08 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:38:08 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:38:08 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:38:08 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:38:08 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:38:08 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:38:08 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:38:08 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:38:08 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:38:19 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:38:19 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:38:19 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:38:19 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:38:19 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:38:19 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:38:19 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:38:19 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:38:19 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:38:19 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:38:19 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:38:19 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:38:25 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:38:25 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:38:25 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:38:25 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:38:25 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:38:25 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:38:25 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:38:25 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:38:25 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:38:25 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:38:25 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:38:25 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:39:16 core.config[359] - INFO: Setting alert_on_mention.
+2025-12-06 18:43:39 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:43:39 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:43:39 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:43:40 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:43:40 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:43:40 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:43:40 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:43:40 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:43:40 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:43:40 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:43:40 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:43:40 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:44:49 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:44:49 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:44:49 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:44:49 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:44:49 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:44:49 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:44:49 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:44:49 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:44:49 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:44:49 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:44:49 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:44:49 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:45:44 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:45:44 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:45:45 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:45:45 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:45:45 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:45:45 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:45:45 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:45:45 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:45:45 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:45:45 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:45:45 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:45:45 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_selection_log.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_precreate_channel.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_embed_image_url.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_embed_large_image.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_embed_color.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:46:25 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:48:17 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:48:17 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:48:17 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:48:17 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:48:18 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:48:18 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:48:18 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:48:18 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:48:18 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:48:18 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:48:18 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:48:18 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:48:54 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:48:54 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:48:54 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:48:54 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:48:54 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:48:54 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:48:54 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:48:54 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:48:54 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:48:54 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:48:54 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:48:54 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:49:12 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:49:12 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:49:12 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:49:12 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:49:12 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:49:12 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:49:12 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:49:12 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:49:12 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:49:12 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:49:12 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:49:12 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:49:18 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:49:18 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:49:18 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:49:18 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:49:18 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:49:18 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:49:18 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:49:18 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:49:18 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:49:18 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:49:18 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:49:18 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:49:27 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:49:27 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:49:27 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:49:27 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:49:27 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:49:27 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:49:27 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:49:27 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:49:27 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:49:27 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:49:27 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:49:27 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:49:36 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:49:36 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:49:36 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:49:36 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:49:36 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:49:36 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:49:36 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:49:36 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:49:36 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:49:36 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:49:36 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:49:36 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:50:40 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:50:40 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:50:40 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:50:40 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:50:40 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:50:40 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:50:40 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:50:40 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:50:40 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:50:40 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:50:40 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:50:40 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:51:40 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:51:40 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:51:40 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:51:40 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:51:40 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:51:40 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:51:40 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:51:40 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:51:40 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:51:40 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:51:40 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:51:40 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:53:40 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:53:40 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:53:40 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:53:40 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:53:40 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:53:40 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:53:40 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:53:40 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:53:40 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:53:40 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:53:40 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:53:40 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:55:08 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:55:08 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:55:08 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:55:08 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:55:08 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:55:08 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:55:08 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:55:08 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:55:08 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:55:08 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:55:08 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:55:08 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:55:23 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:55:23 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:55:23 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:55:23 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:55:23 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:55:23 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:55:23 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:55:23 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:55:23 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:55:23 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:55:23 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:55:23 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:56:24 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:56:24 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:56:24 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:56:24 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:56:24 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:56:24 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:56:24 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:56:24 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:56:24 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:56:24 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:56:24 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:56:24 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 18:56:45 core.config[359] - INFO: Setting thread_creation_menu_enabled.
+2025-12-06 18:56:45 core.config[359] - INFO: Setting thread_creation_menu_options.
+2025-12-06 18:56:46 core.config[359] - INFO: Setting thread_creation_menu_submenus.
+2025-12-06 18:56:46 core.config[359] - INFO: Setting thread_creation_menu_timeout.
+2025-12-06 18:56:46 core.config[359] - INFO: Setting thread_creation_menu_close_on_timeout.
+2025-12-06 18:56:46 core.config[359] - INFO: Setting thread_creation_menu_anonymous_menu.
+2025-12-06 18:56:46 core.config[359] - INFO: Setting thread_creation_menu_embed_text.
+2025-12-06 18:56:46 core.config[359] - INFO: Setting thread_creation_menu_dropdown_placeholder.
+2025-12-06 18:56:46 core.config[359] - INFO: Setting thread_creation_menu_embed_title.
+2025-12-06 18:56:46 core.config[359] - INFO: Setting thread_creation_menu_embed_footer.
+2025-12-06 18:56:46 core.config[359] - INFO: Setting thread_creation_menu_embed_thumbnail_url.
+2025-12-06 18:56:46 core.config[359] - INFO: Setting thread_creation_menu_embed_footer_icon_url.
+2025-12-06 19:38:58 core.config[359] - INFO: Setting mention.
+2025-12-06 20:30:32 __main__[1952] - WARNING: CommandNotFound: Command "thread_creation_menu_dropdown_placeholder" is not found
+2025-12-06 20:31:42 __main__[1952] - WARNING: CommandNotFound: Command "advanced-menu" is not found
+2025-12-06 20:38:01 __main__[1952] - WARNING: CommandNotFound: Command "purge" is not found
+2025-12-06 20:52:30 discord.gateway[575] - INFO: Shard ID None has successfully RESUMED session ed218c296abba469817a3a4d9e1a12f9.
